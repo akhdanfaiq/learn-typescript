@@ -8,9 +8,24 @@
  * The current stock available in the warehouse is 18 units.
  * 
  * Task:
- * 1. Identify every value that should become a variable.
+ * 1. Identify every value th   `at should become a variable.
  * 2. Choose an appropriate variable name for each value.
  * 3. Determine the correct data type.
  * 4. Declare all variables in TypeScript.
  * 5. Display the product data using console.log.
  */
+
+const product =  {
+code:"KBR-001",
+price: 8500000, 
+discount: 0.25,
+stock: 18
+}
+
+const customer = {
+customerPlan: 2,
+premiumMember: true,
+freeShipping: true 
+}
+
+console.log (product, customer);

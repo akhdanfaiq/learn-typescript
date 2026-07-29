@@ -9,3 +9,45 @@
  * 
  * display the attendance data using console.log.
  */
+
+type attendance = {
+    id : number;
+    name : string;
+    date : Date;
+    checkIn : string;
+    checkOut : string;
+    totalWorkingHours : number;
+    present : boolean;
+};
+
+const attendance: attendance[] = [
+{
+    id : 101,
+    name : "Deafi Putri", 
+    date : new Date ("2026-07-26"),
+    checkIn : "06:00",
+    checkOut : "15:59",
+    totalWorkingHours : 8,
+    present : true
+},
+{
+    id : 102,
+    name : "Joko Dodowi", 
+    date : new Date ("2026-07-26"),
+    checkIn : "05:38",
+    checkOut : "16:19",
+    totalWorkingHours : 8,
+    present : true
+},
+{
+    id : 102,
+    name : "Praowo tisubian", 
+    date : new Date ("2026-07-26"),
+    checkIn : "05:51",
+    checkOut : "16:23",
+    totalWorkingHours : 8,
+    present : true
+},
+];
+
+console.log(attendance);

@@ -10,3 +10,41 @@
  * 
  * display the book data using console.log.
  */
+
+type book = {
+    isbn : number;
+    title : string;
+    authorName : string;
+    totalPages : number; 
+    category : string,
+    available : boolean, 
+};
+
+const book: book[] = [
+{
+    isbn : 900,
+    title : "Hujan",
+    authorName : "Syafirah Vario",
+    totalPages : 400,
+    category : "romance comedy",
+    available : true,
+},
+{
+    isbn : 901,
+    title : "Mariposa",
+    authorName : "Via Rahmati",
+    totalPages : 572,
+    category : "fantasy",
+    available : true,
+},
+{
+    isbn : 902,
+    title : "Sang Penakluk",
+    authorName : "Akhdan Faiq",
+    totalPages : 610,
+    category : "romance thriller",
+    available : false,
+},
+];
+
+console.log(book);

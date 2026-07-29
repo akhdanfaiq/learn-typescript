@@ -11,3 +11,74 @@
  * 
  * display the registration data using console.log.
  */
+
+type Student = {
+  studentId: string;
+  fullName: string;
+  gradeLevel: string;
+};
+
+type Course = {
+  courseId: string;
+  courseTitle: string;
+  instructorName: string;
+  totalLearningHours: number;
+};
+
+type Registration = {
+  student: Student;
+  course: Course;
+  registrationDate: string;
+  isPaid: boolean;
+};
+
+const registrations: Registration[] = [
+  {
+    student: {
+      studentId: "STD001",
+      fullName: "Budi Santoso",
+      gradeLevel: "10th Grade",
+    },
+    course: {
+      courseId: "CRS101",
+      courseTitle: "Introduction to JavaScript",
+      instructorName: "John Doe",
+      totalLearningHours: 20,
+    },
+    registrationDate: "2026-07-20",
+    isPaid: true,
+  },
+  {
+    student: {
+      studentId: "STD002",
+      fullName: "Siti Rahma",
+      gradeLevel: "11th Grade",
+    },
+    course: {
+      courseId: "CRS102",
+      courseTitle: "Advanced TypeScript",
+      instructorName: "Jane Smith",
+      totalLearningHours: 35,
+    },
+    registrationDate: "2026-07-22",
+    isPaid: false,
+  },
+  {
+    student: {
+      studentId: "STD003",
+      fullName: "Andi Wijaya",
+      gradeLevel: "12th Grade",
+    },
+    course: {
+      courseId: "CRS103",
+      courseTitle: "Web Development with React",
+      instructorName: "Alex Johnson",
+      totalLearningHours: 40,
+    },
+    registrationDate: "2026-07-25",
+    isPaid: true,
+  },
+];
+
+console.log(registrations);
+

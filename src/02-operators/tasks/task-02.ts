@@ -14,3 +14,12 @@
  * Task: Store and display the result in a variable named "isEligible"
 
  */
+
+const finalScore: number = 82
+const Attendance: number = 94
+const tuitionPaid: boolean = true
+
+const isEligible: boolean= (finalScore >= 75 && Attendance >= 90 && tuitionPaid)
+
+console.log("Apakah siswa boleh mengikuti wisuda? = ")
+console.log(isEligible)

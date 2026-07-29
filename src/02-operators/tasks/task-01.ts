@@ -14,3 +14,15 @@
  *  - Final payment
  * 2. Display the calculation results.
  */
+
+const friedRice: number = 18.000
+const mineralWater: number = 5.000
+const member: boolean = true
+const discount: number = 10.000
+
+console.log("Total food price")
+console.log(friedRice*3)
+console.log("Total drink Price")
+console.log(mineralWater*2)
+console.log("Total price")
+console.log(friedRice*3+mineralWater*2-discount)

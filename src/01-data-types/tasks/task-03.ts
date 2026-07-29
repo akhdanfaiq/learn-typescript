@@ -9,3 +9,33 @@
  * 
  * display the student data using console.log.
  */
+
+type student = {
+    id : number;
+    name : string;
+    age : number;
+    active : boolean;
+};
+
+const student: student[] = [
+{
+    id : 1,
+    name : "Javier Praba", 
+    age : 16,
+    active : true,
+},
+{
+    id : 2,
+    name : "Aditya Rahma",
+    age : 17,
+    active : true,
+},
+{
+    id : 3,
+    name : "Faliha Afra",
+    age : 16,
+    active : true,
+},
+];
+
+console.log(student);

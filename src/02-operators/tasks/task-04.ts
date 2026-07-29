@@ -22,3 +22,27 @@
  *  - Calculate the final payment.
 
  */
+
+const mechanicalKeyboard: number = 850000;
+const wirelessMouse: number = 275000;
+const mousePad: number = 120000;
+const isPremiumMember: boolean = true;
+
+let subtotal: number = mechanicalKeyboard + (wirelessMouse * 2) + mousePad; 
+
+let totalItems: number = 0;
+// 1 Mechanical Keyboard
+totalItems++; 
+// 2 Wireless Mice
+totalItems++; 
+totalItems++; 
+// 1 Mouse Pad
+totalItems++; 
+
+const discountAmount: number = subtotal > 1000000? subtotal * 0.10 : 0;
+const finalPayment: number = subtotal - discountAmount;
+
+console.log("Subtotal:", subtotal);
+console.log("Total Items Purchased:", totalItems);
+console.log("Discount Amount:", discountAmount);
+console.log("Final Payment:", finalPayment);

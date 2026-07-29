@@ -17,3 +17,17 @@
  * - Bonus
  * - Final salary
  */
+
+const employeeName: string = "Dimas"
+const basicSalary: number = 5000000
+const overtimeHours: number = 12
+const overtimeRate: number = 50000
+let bonus: number = 0
+const overtimeCondition = overtimeHours >= 10? bonus += 300000 : 0;
+
+const overtimePay: number = (overtimeRate * overtimeHours)
+
+console.log(`total overtime pay = ${overtimePay}`)
+console.log(`total bonus = ${bonus}`)
+console.log(`Final salary = ${basicSalary + overtimePay + bonus}`)
+

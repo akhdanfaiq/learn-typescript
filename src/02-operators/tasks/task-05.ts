@@ -33,3 +33,27 @@
  * - Calculate the remaining scholarship budget.
  * - Display whether the student is accepted.
  */
+
+const studentName: string = "Alya Putri";
+const gpa: number = 3.89;
+const familyIncome: number = 4200000;
+const competitionCount: number = 4;
+const hasDisciplinaryRecord: boolean = false; 
+const isDocumentsComplete: boolean = true;    
+const totalBudget: number = 500000000;
+
+const isEligible: boolean = 
+  gpa >= 3.75 &&
+  familyIncome < 5000000 &&
+  competitionCount >= 3 &&
+  !hasDisciplinaryRecord && 
+  isDocumentsComplete;
+
+const scholarshipAmount: number = isEligible ? 12000000 : 0;
+
+// 4. Hitung sisa anggaran universitas
+const remainingBudget: number = totalBudget - scholarshipAmount;
+
+console.log(`Apakah ${studentName} diterima?`, isEligible);
+console.log("Jumlah Beasiswa:", scholarshipAmount);
+console.log("Sisa Anggaran Beasiswa:", remainingBudget);
