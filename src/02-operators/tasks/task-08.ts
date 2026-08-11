@@ -24,3 +24,35 @@
  * - Final bill
  * - Green Energy Program eligibility
  */
+
+const previousMeter: number = 25640;
+const currentMeter: number = 25892;
+const pricePerKwh: number = 1650;
+const isSolarPanelInstalled: boolean = true;
+const isEnergySavingMode: boolean = false;
+
+const totalEnergyConsumption: number = currentMeter - previousMeter;
+
+const electricityBill: number = totalEnergyConsumption * pricePerKwh;
+
+let discountRate: number = 0;
+if (isSolarPanelInstalled) {
+  discountRate += 0.20; 
+}
+if (isEnergySavingMode) {
+  discountRate += 0.05; 
+}
+
+const discountAmount: number = electricityBill * discountRate;
+const finalBill: number = electricityBill - discountAmount;
+
+const isEligibleForGreenProgram: boolean = 
+  isSolarPanelInstalled && 
+  totalEnergyConsumption < 300 && 
+  isEnergySavingMode;
+
+console.log(`Total Energy Consumption : ${totalEnergyConsumption} kWh`);
+console.log(`Electricity Bill         : Rp ${electricityBill}`);
+console.log(`Discount                 : Rp ${discountAmount}`);
+console.log(`Final Bill               : Rp ${finalBill}`);
+console.log(`Green Energy Eligible    : ${isEligibleForGreenProgram ? 'Yes' : 'No'}`);
